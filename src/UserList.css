@@ -1,0 +1,57 @@
+/* Conteneur principal de la liste d'utilisateurs */
+.user-list-container {
+  max-width: 900px; /* Largeur maximale */
+  margin: 0 auto;   /* Centrer horizontalement */
+  padding: 20px;
+  font-family: Arial, sans-serif; /* Police */
+}
+
+/* Titre de la liste */
+.user-list-container h1 {
+  text-align: center; /* Centré */
+  color: #333;        /* Couleur gris foncé */
+  margin-bottom: 30px; /* Espace sous le titre */
+}
+
+/* Conteneur des cartes avec grille responsive */
+.user-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Colonnes adaptatives */
+  gap: 20px; /* Espacement entre les cartes */
+}
+
+/* Style de chaque carte utilisateur */
+.user-card {
+  background-color: #fff; /* Fond blanc */
+  border-radius: 12px;    /* Bords arrondis */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Ombre légère */
+  padding: 15px;
+  text-align: center; /* Centrer le texte dans la carte */
+  transition: transform 0.2s, box-shadow 0.2s; /* Animation au hover */
+}
+
+/* Effet au survol */
+.user-card:hover {
+  transform: translateY(-5px); /* Légère translation vers le haut */
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2); /* Ombre plus grande */
+}
+
+/* Avatar utilisateur */
+.user-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%; /* Cercle parfait */
+  margin-bottom: 15px;
+}
+
+/* Informations de l'utilisateur */
+.user-info h2 {
+  margin: 10px 0 5px; /* Marges du titre */
+  color: #007bff;     /* Couleur bleu */
+}
+
+.user-info p {
+  margin: 3px 0;       /* Marges des paragraphes */
+  color: #555;         /* Couleur gris moyen */
+  font-size: 0.9rem;   /* Taille légèrement plus petite */
+}
